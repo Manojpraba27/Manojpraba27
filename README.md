@@ -49,8 +49,6 @@
 
 ---
 
-s
-
 > **"Success is the sum of small efforts, repeated day in and day out."**
 
 ⭐ If you like my work, feel free to explore my repositories and connect with me!
